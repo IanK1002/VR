@@ -34,7 +34,7 @@ var APP_DATA = {
           "yaw": -1.6667235111062269,
           "pitch": 0.0355091163981065,
           "title": "蠟筆小新春日部情報發信館",
-          "text": "Text"
+          "text": "<div>是位於日本埼玉縣春日部市</div><div><br></div><div><br></div>"
         }
       ]
     }
@@ -43,7 +43,7 @@ var APP_DATA = {
   "settings": {
     "mouseViewMode": "drag",
     "autorotateEnabled": true,
-    "fullscreenButton": false,
-    "viewControlButtons": false
+    "fullscreenButton": true,
+    "viewControlButtons": true
   }
 };
